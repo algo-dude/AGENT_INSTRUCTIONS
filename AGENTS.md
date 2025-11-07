@@ -43,4 +43,54 @@ Summary
 
 Following these principles results in: - Maintainable, extendable code - Fewer bugs and faster debugging - Better team collaboration - Professional quality standards
 
+## Working Documentation
+
+Maintain organized work logs to track progress without cluttering the project root.
+
+### Directory Structure
+```
+working_docs/
+├── current/           # Active work in progress
+│   ├── task-name.md   # Current task checklist/notes
+│   └── ...
+└── completed/         # Finished work (commit when moved here)
+    ├── phase-0-loader.md
+    └── ...
+```
+
+### Guidelines
+- **Create task files**: When starting work, create `working_docs/current/[task-name].md`
+- **Update frequently**: Check off completed items, add notes, track decisions
+- **Be specific**: Include file paths, function names, test results
+- **Move when done**: `mv working_docs/current/[task].md working_docs/completed/`
+- **Commit completed work**: Always `git commit` after moving to completed/
+- **Keep root clean**: Never create markdown tracking files in project root
+
+### Task File Template
+```markdown
+# Task: [Name]
+**Started:** YYYY-MM-DD
+**Status:** In Progress / Blocked / Complete
+
+## Checklist
+- [ ] Sub-task 1
+- [ ] Sub-task 2
+- [x] Sub-task 3 (completed)
+
+## Decisions Made
+- Decision 1: Reasoning...
+- Decision 2: Reasoning...
+
+## Files Modified
+- `path/to/file.py` - Description of changes
+
+## Tests
+- [ ] Unit tests passing
+- [ ] Integration tests passing
+
+## Notes
+- Important observation...
+- Edge case found...
+```
+
 Remember: Good code is simple, clear, and purposeful.
